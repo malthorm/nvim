@@ -1,0 +1,12 @@
+{
+  "Data assignment": {
+    "prefix": "data",
+    "body": "data=\"$0\"",
+    "description": "data=\"...\" with cursor in quotes"
+  },
+  "Content assignment": {
+    "prefix": "con",
+    "body": "content=$0",
+    "description": "content=... for omw content files"
+  }
+}

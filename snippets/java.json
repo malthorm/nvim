@@ -1,0 +1,37 @@
+{
+  "JUnit 5 test method": {
+    "prefix": "test",
+    "body": [
+      "@Test",
+      "void ${1:methodName}() {",
+      "    $0",
+      "}"
+    ],
+    "description": "JUnit 5 @Test method skeleton"
+  },
+
+  "JUnit 5 test class": {
+    "prefix": "testclass",
+    "body": [
+      "import org.junit.jupiter.api.Test;",
+      "import static org.junit.jupiter.api.Assertions.*;",
+      "",
+      "class ${TM_FILENAME_BASE} {",
+      "    @Test",
+      "    void ${1:methodName}() {",
+      "        $0",
+      "    }",
+      "}"
+    ],
+    "description": "Full JUnit 5 test class skeleton"
+  },
+  "assertThrows": {
+    "prefix": "athrows",
+    "body": [
+      "assertThrows(${1:Exception.class}, () -> {",
+      "    $0",
+      "});"
+    ],
+    "description": "JUnit assertThrows"
+  }
+}

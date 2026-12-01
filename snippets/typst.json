@@ -1,0 +1,125 @@
+{
+  "Display math": {
+    "prefix": "dm",
+    "body": "$ $1 $\n$0",
+    "description": "Display math block"
+  },
+  "Aligned equations": {
+    "prefix": "align",
+    "body": ["$", "  $1 &= $2 \\\\", "  &= $3", "$", "$0"],
+    "description": "Multi-line aligned equation"
+  },
+  "Sum": {
+    "prefix": "sum",
+    "body": "sum_(${1:i=1})^(${2:n}) $0",
+    "description": "Sum with bounds"
+  },
+  "Integral": {
+    "prefix": "int",
+    "body": "integral_(${1:a})^(${2:b}) $0",
+    "description": "Definite integral"
+  },
+  "Limit": {
+    "prefix": "lim",
+    "body": "lim_(${1:x -> 0}) $0",
+    "description": "Limit"
+  },
+  "Cases": {
+    "prefix": "cases",
+    "body": ["cases(", "  $1 \"if\" $2,", "  $3 \"otherwise\"", ")$0"],
+    "description": "Piecewise function"
+  },
+  "Matrix 2x2": {
+    "prefix": "mat2",
+    "body": "mat($1, $2; $3, $4)$0",
+    "description": "2x2 matrix"
+  },
+  "Matrix 3x3": {
+    "prefix": "mat3",
+    "body": ["mat(", "  $1, $2, $3;", "  $4, $5, $6;", "  $7, $8, $9", ")$0"],
+    "description": "3x3 matrix"
+  },
+  "Theorem": {
+    "prefix": "thm",
+    "body": ["*Theorem ${1:1}.* $2", "", "*Proof.* $0"],
+    "description": "Theorem with proof scaffold"
+  },
+  "Lemma": {
+    "prefix": "lem",
+    "body": ["*Lemma ${1:1}.* $2", "", "*Proof.* $0"],
+    "description": "Lemma with proof scaffold"
+  },
+  "Definition": {
+    "prefix": "def",
+    "body": "*Definition ${1:1}.* $0",
+    "description": "Definition"
+  },
+  "Proposition": {
+    "prefix": "prop",
+    "body": ["*Proposition ${1:1}.* $2", "", "*Proof.* $0"],
+    "description": "Proposition with proof scaffold"
+  },
+  "Corollary": {
+    "prefix": "cor",
+    "body": "*Corollary ${1:1}.* $0",
+    "description": "Corollary"
+  },
+  "Proof": {
+    "prefix": "pf",
+    "body": "*Proof.* $0",
+    "description": "Proof block"
+  },
+  "QED": {
+    "prefix": "qed",
+    "body": "#h(1fr) $square.stroked$",
+    "description": "QED mark, right-aligned"
+  },
+  "Figure": {
+    "prefix": "fig",
+    "body": [
+      "#figure(",
+      "  image(\"$1\", width: ${2:80%}),",
+      "  caption: [$3],",
+      ") <fig:${4:label}>$0"
+    ],
+    "description": "Figure with image and caption"
+  },
+  "Code block": {
+    "prefix": "code",
+    "body": ["```${1:lang}", "$2", "```$0"],
+    "description": "Code listing"
+  },
+  "Table": {
+    "prefix": "table",
+    "body": [
+      "#table(",
+      "  columns: ${1:3},",
+      "  [$2], [$3], [$4],",
+      "  [$5], [$6], [$7],",
+      ")$0"
+    ],
+    "description": "Basic table"
+  },
+  "Problem": {
+    "prefix": "prob",
+    "body": ["= Problem ${1:1}", "", "$2", "", "*Solution.* $0"],
+    "description": "Problem heading with solution scaffold"
+  },
+  "Exercise sheet preamble": {
+    "prefix": "sheet",
+    "body": [
+      "#set page(margin: 2cm)",
+      "#set heading(numbering: \"1.\")",
+      "#set math.equation(numbering: \"(1)\")",
+      "",
+      "#align(center)[",
+      "  #text(size: 14pt, weight: \"bold\")[${1:Sheet Title}]",
+      "  #v(0.2em)",
+      "  ${2:Course} · ${3:Date}",
+      "]",
+      "",
+      "$0"
+    ],
+    "description": "Exercise sheet header"
+  }
+}
